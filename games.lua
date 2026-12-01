@@ -7,12 +7,12 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/2hiyvxnx/s1.enc",
-                sha256 = "064f451a42634dfd92b5a9c09a15d503eb0947d60cc31e76e6cf9b4111b282ca",
-                size = 15823,
+                sha256 = "3a5a03fe2b1267a9184929c3f783908479cc360c6ae1e4a57ab189d140b3c498",
+                size = 15927,
                 name = "s1",
             },
             hooks = {
@@ -22,15 +22,15 @@ games = {
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/2hiyvxnx/meta.json",
-                sha256 = "0995d94a582e54e68ccdd75c3581071e62e69b215afdec42285e0bca9270b99f",
-                size = 402,
+                sha256 = "70fd255dfa8d037d5ab41440f752be90ccf8162a66dfbe5f97870e5fa949d504",
+                size = 466,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/2hiyvxnx/s1.enc",
-                sha256 = "064f451a42634dfd92b5a9c09a15d503eb0947d60cc31e76e6cf9b4111b282ca",
-                size = 15823,
+                sha256 = "3a5a03fe2b1267a9184929c3f783908479cc360c6ae1e4a57ab189d140b3c498",
+                size = 15927,
                 name = "s1",
             },
         },
@@ -42,12 +42,12 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/gbgsxib7/s1.enc",
-                sha256 = "5e26cb1c98466cbd62f7d2cced8840e112f24737bc267badf13334540476e2ac",
-                size = 10351,
+                sha256 = "e502e623f91d92aad97b3b3b498273e088e6c60095581086e12b7b0886299999",
+                size = 10475,
                 name = "s1",
             },
             hooks = {
@@ -57,15 +57,15 @@ games = {
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/gbgsxib7/meta.json",
-                sha256 = "77b076e4cf8fe7b41661d975c046f92de15b293a2fa4913778d43dba174e92ca",
-                size = 400,
+                sha256 = "0b9081d9e8fd532f02aa425d45ed3a2a503134b81989c27178f5c6d912bc24bb",
+                size = 464,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/gbgsxib7/s1.enc",
-                sha256 = "5e26cb1c98466cbd62f7d2cced8840e112f24737bc267badf13334540476e2ac",
-                size = 10351,
+                sha256 = "e502e623f91d92aad97b3b3b498273e088e6c60095581086e12b7b0886299999",
+                size = 10475,
                 name = "s1",
             },
         },
@@ -77,12 +77,12 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/wsf4jmfp/s1.enc",
-                sha256 = "a42fb24c7c39033a4aec2a56dfcaa2c8e2a5b7058592a97f9b5e12b93dc995d6",
-                size = 28807,
+                sha256 = "1b80c42274058c50f3963c29d4b86b573e78cc2b3c567b728e810da02852436a",
+                size = 28935,
                 name = "s1",
             },
             hooks = {
@@ -92,21 +92,21 @@ games = {
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/wsf4jmfp/meta.json",
-                sha256 = "5b604b883944ece5d650d6ee22cce2427ee5054b1983a4683e345b2c01558abb",
-                size = 738,
+                sha256 = "73101fa287409f79da827200998ee40c8053b69d2c200d3b073c4551511a2a6b",
+                size = 802,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/wsf4jmfp/s1.enc",
-                sha256 = "a42fb24c7c39033a4aec2a56dfcaa2c8e2a5b7058592a97f9b5e12b93dc995d6",
-                size = 28807,
+                sha256 = "1b80c42274058c50f3963c29d4b86b573e78cc2b3c567b728e810da02852436a",
+                size = 28935,
                 name = "s1",
             },
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/wsf4jmfp/s2.enc",
-                sha256 = "c76a33e07541b320a2bf9c80e3550b310422305bd4de4aa8efceb46e4247405a",
-                size = 3659,
+                sha256 = "e3de2c936367425e555419b9b9f2ffdeae7ee9ca261a00b58080e2e7a74e7946",
+                size = 3715,
                 name = "s2",
             },
         },
@@ -118,25 +118,25 @@ games = {
         hasSave = false,
         supportsAdvanced = false,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/qgcfhhzq/s1.enc",
-                sha256 = "06159e73be996dbd4276342fef84807965bfce8306d84a979ea85499c2d31601",
-                size = 6015,
+                sha256 = "b71a9ad42621235224bdc2fd10bad7e433f45892c734c062045fb3886138b63d",
+                size = 6059,
                 name = "s1",
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/qgcfhhzq/meta.json",
-                sha256 = "0b27bfda629e460c0a0df686e1097bc49a7ddaf9a254d123f43300c88699776e",
-                size = 402,
+                sha256 = "10e008f04350ac566ec094a8225a32d086a79c28646567eb67d2656252033583",
+                size = 466,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/qgcfhhzq/s1.enc",
-                sha256 = "06159e73be996dbd4276342fef84807965bfce8306d84a979ea85499c2d31601",
-                size = 6015,
+                sha256 = "b71a9ad42621235224bdc2fd10bad7e433f45892c734c062045fb3886138b63d",
+                size = 6059,
                 name = "s1",
             },
         },
@@ -148,30 +148,30 @@ games = {
         hasSave = true,
         supportsAdvanced = false,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/s1.enc",
-                sha256 = "544e6510c51bc42773450ddfb378e721302e8ffae98faa02fdf2879abb34d08a",
-                size = 53779,
+                sha256 = "d1f691ecc00370aaa8306a6c9646abe8be4485388e1a53d9b7a5336136882a43",
+                size = 53843,
                 name = "s1",
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/meta.json",
-                sha256 = "06a4ab72c9a17dc0dfdf66ed151588fdca881993c2e4531e118756fe69e93a98",
-                size = 812,
+                sha256 = "1553f0d1671797d7bd7607b80774071a790911b1668f7711a78227b437da927b",
+                size = 876,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/s1.enc",
-                sha256 = "544e6510c51bc42773450ddfb378e721302e8ffae98faa02fdf2879abb34d08a",
-                size = 53779,
+                sha256 = "d1f691ecc00370aaa8306a6c9646abe8be4485388e1a53d9b7a5336136882a43",
+                size = 53843,
                 name = "s1",
             },
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/s2.enc",
-                sha256 = "60ff8652917e2479eac6b46ce4a98a0bdaf10e124273b99c4a118513d1974434",
+                sha256 = "f6c4abf95259e59b0bb25628f206bdb3ceda923b1e0efe544e59faae7f1a333c",
                 size = 55615,
                 name = "s2",
             },
@@ -184,25 +184,25 @@ games = {
         hasSave = false,
         supportsAdvanced = false,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/izsnm7p2/s1.enc",
-                sha256 = "a2309941f61407eadfb10a4f6a7762a75d84db2319c4cbff4c1451c1053938a7",
-                size = 3011,
+                sha256 = "bfd4f64abe4cf585169f896cd30ddea32d20861e1233b2d959b7b31fb4d07037",
+                size = 3103,
                 name = "s1",
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/izsnm7p2/meta.json",
-                sha256 = "b9d6d215228354398947992bc9b3e228ea23b8ea2161610476bab6eda5d0730c",
-                size = 406,
+                sha256 = "9aeb61dcc26be27595a1e574781fb3cb3f367e2d2d75c33846a675b6215d83d6",
+                size = 470,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/izsnm7p2/s1.enc",
-                sha256 = "a2309941f61407eadfb10a4f6a7762a75d84db2319c4cbff4c1451c1053938a7",
-                size = 3011,
+                sha256 = "bfd4f64abe4cf585169f896cd30ddea32d20861e1233b2d959b7b31fb4d07037",
+                size = 3103,
                 name = "s1",
             },
         },
@@ -214,12 +214,12 @@ games = {
         hasSave = true,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/4k4irwpj/s1.enc",
-                sha256 = "8d202da355b363d67206a857aceade72c602b31eda553619be7f8895ef1792a8",
-                size = 5495,
+                sha256 = "c46c2353cd641df273afd77488c56bd0fe07a14f1692ae4e1797c14b8a183883",
+                size = 5599,
                 name = "s1",
             },
             hooks = {
@@ -229,15 +229,15 @@ games = {
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/4k4irwpj/meta.json",
-                sha256 = "d72dbf26e7d5ef649821726b1e19b16f6b2832e6322fe9af98e48e0d518d9bcf",
-                size = 407,
+                sha256 = "b27358a06fab6f0268096e25b15bdb460c1039f98e63417b192d1c8218c2ede1",
+                size = 471,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/4k4irwpj/s1.enc",
-                sha256 = "8d202da355b363d67206a857aceade72c602b31eda553619be7f8895ef1792a8",
-                size = 5495,
+                sha256 = "c46c2353cd641df273afd77488c56bd0fe07a14f1692ae4e1797c14b8a183883",
+                size = 5599,
                 name = "s1",
             },
         },
@@ -249,12 +249,12 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/pghcf24y/s1.enc",
-                sha256 = "b4e15b03abab0d0400a1d6b415e3551566003debbd8b278388b6992e09b7063e",
-                size = 10595,
+                sha256 = "62bd3c68d55f0d1b050c0dd84dc3ce438c6c5be435cb1a2aafbaa3d75d0a6055",
+                size = 10727,
                 name = "s1",
             },
             hooks = {
@@ -264,15 +264,15 @@ games = {
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/pghcf24y/meta.json",
-                sha256 = "7ef909ef9fb72679b60a9d5b019985d30ec807883510f58ae6379737a9683c82",
-                size = 402,
+                sha256 = "5d983fb907b4a016e10c38596e91dcdaa84e68a8a010fe230afe5befffd70b60",
+                size = 466,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/pghcf24y/s1.enc",
-                sha256 = "b4e15b03abab0d0400a1d6b415e3551566003debbd8b278388b6992e09b7063e",
-                size = 10595,
+                sha256 = "62bd3c68d55f0d1b050c0dd84dc3ce438c6c5be435cb1a2aafbaa3d75d0a6055",
+                size = 10727,
                 name = "s1",
             },
         },
@@ -284,12 +284,12 @@ games = {
         hasSave = true,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1803644880,
+        expire = 1803882243,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/ufqafgi4/s1.enc",
-                sha256 = "4c0363995a867751cb1a6e98c6cfea9d75597e90f350cd718197a50a467cbcb3",
-                size = 2715,
+                sha256 = "7c309bbaffdd0aab295defdc8c95150545d34eee9c7bc772d8d84b2866134e70",
+                size = 2763,
                 name = "s1",
             },
             hooks = {
@@ -299,15 +299,15 @@ games = {
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/ufqafgi4/meta.json",
-                sha256 = "cab10082858624b64386e8addda4e4349b471769062d5018045be1a40b9e2c1c",
-                size = 400,
+                sha256 = "b42d7a06c85249fdfc3ca0f3b0ca30196e6ac2bb857f38b8d076d7f0f27de163",
+                size = 464,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/ufqafgi4/s1.enc",
-                sha256 = "4c0363995a867751cb1a6e98c6cfea9d75597e90f350cd718197a50a467cbcb3",
-                size = 2715,
+                sha256 = "7c309bbaffdd0aab295defdc8c95150545d34eee9c7bc772d8d84b2866134e70",
+                size = 2763,
                 name = "s1",
             },
         },
@@ -324,9 +324,9 @@ premium = {
     freeSlots = 2,
 }
 
-metaEnc = "dCg-J0tZOUyYLkcmB-7kO5avlNDB_3WvZQODUa_TTFbcckia11rTNv9tsLQGIiPmC3yE8jDjkXWnPgM6U-DcKTUxx-ET15Q9P1UakeOh0PgIvggIYtvJ7MXfu-UTkoYz8y8kzaVmDyjOKxbSgxyxEX1VkvrwwuCvAbR6lkHqiGc5BOaAwCWP4fZPMb9Q-fY2VX65zhdm_49UpukvIwImSOfu-K0uKdbFR1-gALNt16B62t8n-KhOcuJnI-U1gVDD5CgCELr3XFqRvn1FqAWrXHzBMqqY8RJJVciTvLnSGTAbueycwTWuCOal5dnkG1-Lmy6oDBed8L0XEankiHx66cAF9b-k9UO2mqv8WL1zy9VREifWwAQiRlLoC_0NhnKVUZkOCPiWfRi8R0yzJ3GlqTAWyYCqde9Q9CNfaZKxKkQwmXF2ahhNUtbx5L_9KapJ_xh74qPGf6ghX_ig3l3fKQ6cs6valrl0rIp_SCR_fbVBLX2f1UKLdfiZTgrqQyHbxpc6stvtlowqMTh-_Ui_PftdnJTkpuLecDMpv08WrUsYF0LSIsppbNPhocQjxg1kJqJ1_Gp2BZxxLY3gbRUi4KLAho__iHpFPQfIBrgFom00VeTenSJiDZA5rNniO0T7bHzA-niC788ea6_S-QSA3KDRzyt412Dlg8RxV67472ow4zLopi8ASF3VUwlgk5Q1QKYnbNtG8i86elPk705To6K5s-25kH5IJMJE2Ap1gcQZaxJlCj0NG0H4B_G9zgiNYzoMZk78yDu7yMY0tAMjefwGSd02OyDDvPU800uFBZafPHMBeqb70sppnsXb51LYzpAGghdjB1Im5KADhMxaUTbR5UrR_ffgpyfDBW71OxMH3JZ5G9tHaPpGFkTgFHsz2NpxK9hEBS0Ag-PQ4okcqtdIwPhYHAQuMka_IvJ5lfpRnVtysNTAgGVaInQwhwVyRQ8A98uYTFs1lsgMpG_EAG09jRBHg_YcKhCRnjWRwD-dCT9RwPRPddT5Y4PcfH5DHoqR_wvtT4tmfogftEqtxd6OcapRFGcWAJTi9BplHBV8TfTTc1uv8P9wqDcQPDbtg2rWJ34P6g43BsitkQEiBcU7AaP3Whh459zoM9vPnbM6jOhNp2-q4kiRSzUIIZoQ7juSIm3Ve4oKfSZunGjcWO5L59gBD0GtvSNAQILsDDneaNtlsEgm6dz3uFeFPYOT0LEKTx_CV3ryBc3WN5rnktLWScLMj9dee76BYRZK7z2QCr5812fleCtbV6GVYotrrTKkOb7sNqE1fSCI6knAMrVGLRQ0HTNgEWH-HRPz4pKmPTKvGvsbauTJG2j0mjl9dWpvmfz0DvQYelxmtvNaftSzd6gn_l_zr1xKNUJYWL2iNlKWvbESQisWligh8z70vJEpdyCDFvnOBZwhSAATwEL6F1bTmnsTbs4oQbUHgPQVK_qNcJXeZbUSdFncaknbOO3J5FJRE-TMrveI5-y4waRhFVQj6xeU8J9ZyIccLfJsOfpCnbYG25ov51rZuXf7I_otZ6Np7iMGF_mzdPcUbvPTvHx4QC56x4cj01H-7qwICt0lGGcvCBebZT8VFC5CDmViIMB_-B4fNDbuDe42Z0_4qGXKDl6vR3YnF-NaQaLgZSfhcGVDL0Ip11hsNDvdOSxkcqIFaqYv-Qwv-tVm93fVIg13SnPmSFnf6hxEOJmx7jyGgPgeBtUoRcoe5h4e2-auAb5YMy1XKATxIUcndu_xEcTm6dtXnTdzQ8IPDhdN2U94wWcQvl_G6mRnWpm8oHDRUxJpi5kLrlGUPJFSkl6lmji3TFTmXx-sP8X4S93yIXsjm6jD3e6frfwF9f471FicKrfSmNN62Oo8gwapU_cDfFSHy-HYFrysP5rsquM-YBW0fMOhZoWcwf-gLdlEfTV7imbJAOS_6Hl4FUcBxq5SbAI073awtW3eMy26iajFYK9ZJ9BM6DEGqsc5AMCko3dOwEf3HVKUxBjFBNWmTG5h20VVOI7VD9W0qXQyKSXJxVlsnnL1EcD4a_aJU3P-4w5ir1CIoq7UxiIbFnNpcUSFUg2YAvaGBteSbkZy01bBgLF5sC75OE9PIoExhXWRe50HCZJb-s-xA8fPoSW0WyiaRQ7-iaCgxUCiyTYp0ikv1PPqjG8zhMb5PQ9IEmKW0BTqRjtXTENzO0dIQQgFFOfFv_59uUcotdSC65OOJ2xyUibEDH3D-L3YAqQtNJmtJUP2U5Htc788p7R-pTm3UQEKU8Xj4kA3qjiR_gBggFo3OcmPkxr2ezaTgs_8ImetQbSQCIrQfk34MIj6cSfq12OUF_ZN31i9eRGCOCaDde5D_Xsit_gIuxELtQhd95Lc9UMDrCw9_7BSRPojVdydNC804DQx1hf7-QSdPwvWwPTdwOkMYJ_aPCtkGg0QsJVIucVbBzeDZv8TBVEhPWr4V8emlghzgq0pgzyENhbSAfD-mtUa5UXmpKr4BnkMNDpX6mBNItln9YnY_GfkpTSuAD-wK_X-0MdSolcgAkXaWnkQIbqirCoqP8v22BVwasfvxke2no5-ZQRGVD88dC5obQnOhj8rG1MVvEBA3a1EwMc1ZIXP5bs4p8w4ABbWg0cG5ZlvLNZPXr__JdfiRrb2VuM0Vkd15EjGIqD2oY5bevNcWBGOlGwQccbxHn5SV0xZtoWBlkLtCcpd1OKQYgq74B7Q73qi7quprDwynrUqU2eRIHHVcsbJwMKc8hcnlnxzTD61Yog2SapqXPC_2QX6af3v8aQMDuNd5ibSJnf_Db8X946Oo1lFDL4PG8_2e_fRxtBJPtTxE6iBcJohV5cCcbIH4oE313jAS2GZjD-rUyL8lUrFLFacoKDCZjiIkz1hkyMrOGnInLbYqvSwil8SF4IhlY50_Pr2jqAoz_aMd1tC43Mx_aRrdYTU8vRLVSa290h7zUKv6RlCo6O-Y7LSm_tYDH5z6BWCwv3VUQsuUAlcKpxh0m7apOlW3nyYAZ8j0G3SRAQLgZ1cG5pxTJAea1OBwA2AmM_cDCrZf2e5d_ZlipUQzzdX7dbFTlahnz8mxGFAU1Qpo54NkjrpRG-gmJF1ZxgG69sKJtGhMaWKmG4QMiAF80gOi25YoXfJCplv78jKGwPU3YEIZ22NmECvMqehiE6M0pBxVHf8TsXKD294rN4DKV9fKJJx1Ns8f58lWZCKjOmueUS6T57UL77Y6dg4gncBv007N7YRmQQ9Afj6bekUIoCfwcxeMUgdAeNJ3RJIV580S73Kjoj5OUJPaJ-RMpjXml62TqPg-VcBW_pv8S2-XubcMll8t-AoIkmjBNpb4-i5M_-cN5rga3uVH0Rq79Xsl7sBtQh_GJIZRKMkUItRRMQkN4F2BUn6wDHK1fpNy5ABLbePBKsy2KzJUpInXzv9aSGs_k5KM8tOfFirwUXH2vnhzMQKIuMbqq7PmUdAGT34G9dcZgI3T_Fwxs25clxuiGE8TSXKhTugbLNkbiLr7tsx_oHYt_Q2VL1H50q9rs1NdJjidC7AC8_CcTbKcz4yxs2FtS7F58RiPRUYMHvi_lFiXpYy-yOme5WdzpOvI-qUS_DjP0otuCpeMJZa9G4lW1b2ksI-HrV0yNrxRVx2Bjlr--PSbTrkdBkpms-mBX0u8a_320uKJDas7CwI6UQsUcFLE797hB8yQMTWGFqeC6AkFR-QQoHh1eYPuoJMjRW0YGRArbj0UrBewZAEZdsvreHXuaYgn02arr17qXp_0binItN7kOQs10KhRxNe8CgluL3qeqG8JZ3AOcbo9cxv7V6Xh5Az9GOZRm1xKDWQ7HEVZ4v8hswPz1RhXyoFLwlbGKITMSSvEYoCI7RImOpqigRz9V77ESQi1xGbF7z1iMLNzZbu9pHDYsWP9k2cx34BN_mt6Oa1BHuzEjVwYT3ij0T_OcQM4Jb5rswD4ykgcdmEnw5jY6uyuHi7mSKDyMakanKqJblhScrH34tZSwHY0c8r5qeIlYAcv2zkwnprMKxEO9rTyhueMtd7jYMNfM9dU3kaKtgPKDVFRaY8-2laL84g7T-qU9dZHnrgz3UDLgQK3DLZ-ldtbEre7e7HMQPVWVnlQA6g37rtlpRqF7S487UV_s1j9T9_onn2Jv8p5m7UiuTsd_SaulBZrS3fvOUqpXwvOhp_g0FRJwvWyHjuEmqCdn4VofIrw8QN7NE_Cw"
+metaEnc = "lb1M9mYi5ZSZCvx5r3IDRTneFdRrfTRTLUnxhlKK1mNtX4qfnA59pS7LCBnKL5nE45f5E-r_nZye7JzWpyzDKsHTJ8Ag17HNrmhsHmi4HeiHfduK7j3conUN2CZA8OnUrkFZU7kOVWzKLdwOlkJ7DSDC5mUCXCfY09azew_y2UhpdKqrHVeVqzVOIMwdgnD9SLsPEy9C7iOEcYscx3ZnIsKm-sctza9VNpQButdc2bbe3DH1tdRx_n0Yl-f8MCiaQ9yMkGg7cMnl-cowHAWh5bci7i9Osi0yGF3BHbPEvlc7K1CWQxmnfHP9CGD70NaEAorlVlFpitNjIleJJiZBlK_9w977GOFMiEBG1_pcEdy6cgnj5sS8I41hnBQSr5djh7R14o5qJtptShFYO8zuBW2Q7z6Cgn0igo-nmaqNDQJJPADZBSBEMTPPpan8IT5OAJmMifaipCL1x-7sRUDwFD54wRDTnp-hEauZShRslPLB0rbH-_lquTfytfMBga2A3YN_8dbWUy6QZrjLNUobk72Pv-g4wsZPVRO-KBdc3bz2-rRWhhM-RQaC-n_IKmtPf92Jjj10CtAijxQ5nGPxQfRnH5yZK2PBAYRZ9SdE8tpdCTqnzOxyJKsyyOMFt8eukQrvLv8DDyrMAX5SAMG80LQGoMI-J8jmh_-2jpp3ga67mF3Tu67PqgPdke3_RaIsjfwXVphxjXYElQggvuQfAmX2Qv71FDOnt6X8hiAks0RNlTzwS64yywHxpWGwtEtNSCM9rNYjCco8vYmh_zN1l1uohYpjGSP4g2P30rvdYppHiMrVyYkpGqioaT0UCbLK1vTsuyMrPCrWHp2GhB5OuvJUlSzjBc6oSPCVLk_d4LuXYKGE3B-8JfjGc6sGcAMEDfdbK19a9mkZy2d8JruHCr1gn-ySuvQg0SW62WX49aT1p289mGzXK3ugGO_ueQszRpL7dRCs5PMU4iBbdSeYSJpAg0i4VNo8xjKGjABJ9xqNDw7F00YWUCy9_BNusFLvkor00e7DI-dgoeAswJC2f3Mv2u8HE7lLcUymV1CB1AQqsYlG0XQUzZZQQ_-WiBoP-DsrxR0TPTUNw3KHoufzjySRD65l8s9z0JK-X2YrBkUeSmFtTuQpuAyHbvRkSCjJVUNqXcwk9Ey1e95FoNQ--xYLGC4WkPhp0MSJJG3tOZiWR89m-noQqhLKNr2o0R8tvhHEAWJ9HEpTaCbgTsRJ3me5pLx9IDGAXihOtlm6NPsPeup1N6gM9U8bVlPFifR150ivGINN7w6hUqPU0-qeAZL1XEBiPZ4Rq3VwIEeOVbODcIYGM_EpbsiUqTDlA8rjscH-c_3t-2RIuBRmuOPA4a0WcBK-swEKFXTIrOaP0cTzGFeoWr1F3t2Rs11pMCZ-ufod-8qdbLx1Joy0ig8FTq1Q_YMdNCBMHtL21d3BkKeEJAoty5sXyi1hB_xCxttEWLw-kb8kM_tXIad0m5EU5H6L79hjwsSN0r8Uxyt9BEHTeHTwK7Y8MYVd_jirhegu2mVDGgXcONicSv7jB8KYax2gOMExt_5n0uwecoWfdahQcCJknrTHOoDO09jbpubAZH-XS93r9I0VTZzT8mO_XtsUdcsyyleAmMOsYnU1I2aNKxGBxU0-mO4H9Bd8_3HW7JJAMrArWu4GxgC6z3oXj0n87BKCBHI1TiEYyL7LLgDNJJrO4E8xp7Pxsr7tXgcTHJrgPseCyLDSPp8DCKVVeCI1qi-alIxbKK5C1PdZ-iA-jT7g6-vUQdNpZid3Q3SUI65kPdWGfLAREwZvLuNMGubvlDb1JcbM1Jkn8I7YqMtPgc5xNWIiFn9TVGkQr5PJkKROF1vHbCAxs5W5QOrz70Wp8eHOG7RzewnxgC4QGoAJQfN0MJAUIXgTsw5IPpXjfv94DFgtYTO5GY9baPWtRbrMkYQvN2ojf1zq91OiG-50OBwwhXiipMUkLFWuKFry7Phd2tEINhK4Hd9QpD__2pkwZ8UML06V-SIcmhsnewaUb_dF9GkpMfpnu-vW2EZNxNiOsk-DiMHQ6qB-c7_enwnObitf13duE4u8gG2ybNd4Dq-ZNJg1n5sJ-Ibfmnw_E4Qj2s3Jf7D30iteBK5UKAfbt9p1qdUN0AIDXNcvw2IbfO2Q3f7dfhWMNk0zGF-KjBKBzmPHHAhvcG7dxeq7ve_p1_ESq9Mx3gpgQpWOgNifIkvQD5KcNS0K5RdAu2Ir1S5X2lDDM_mxZACxWmx8yBa9jXPEaJB6muSZiBC8f5tCqpdJ8pDPP_fgoxESeNwtuK56GpRMGo89NpFIGXDmUtV3KJ07aOuWXUq0dV5EyWbN53vlJL96vdyaULoNJEEeEMfHCf90rLxTTc-R1btFg1XkaJo7ZNehMYtDegnT_PKZY9y1_5rAIofl2Qir35uM9TSdVzxk6rR79qy0yEHGoiN3x5cChFxagHE3LURtUEKsvEms9mF2AjxANLO40qO2bq7LLPcorF_BBCTXqzFUPkx-adynj4BXn66aH2Hqrzkha5ksvzhITM72GY5rukUj_T4cre2O2cWdiVcrwtvZEbIfgbUEdRT0Pr6eTKpCr86vrwyn3kpSsxgEF8fGuXhJoPI_xoqBAGemMQd7XX0FR1qtwxbDHXLFFWncNJ9J2xELfGWaDwZytpq1D_NwmdQY6OjLkwZim2r6P7rUh3z3QwGGdbHheDDjx8x_alImcQPPPT7qaZqHEHo_p5pqR9D9kqd8AW0aZ0nE1GJaEO6gUhv32eKjoHDgyBLrvzCBay3zyz0ngrRd6m4udEV3c1iIZ4gtdhUipstcP37fVXAFUzTmLX-pVzCF87u6YD9UlI5mD2m8SMfaCmJtPFpVn2Cvmnxo-Vh5AynMKfbikmWidWaPEe5Xzr4R42Tz0YphGJ091WiLOD5Y3ytvRyNgovEKgx24ZQ6pkYrsNmvHbERQNQfV-58EWe5eblRgmd-9nUkncuSygku1iUFHiiaJR0k7yFhmIkUqmx7vmgQYQar88mTFI055D3P2ZTYo_ap8xTVGUVI7_TEAnihAB_O9LFl6l3pLhx5cj5HtqR6_8FE6hxhVAR4fLhxFSQPsHmQ8ONzTAxD-V6m01z_42O3kZsEYJRNxr1XsFh4PslV2XEInDPab8Re5hKVmohBpWdoUWGgcM5o0noJKj9Km_UT-oPXAO6EU71KKLHtgeukOz2qmNdmGZNmHXFZbOtL3F83t9NtDYpDQrgTkdXj0lD2GNiok9yyGq87d-6iaSjTgmxpUuORQk7YtNUop0Oak3GIifc1Q1zySOaWJ5FuvjCVcokqjvk2W-mbQf_ZLcSIygwHF4LmL02hzKHUKXXUL4AJWZj5Te-OiwCH-jEzSs_j185r5mk6DRDty2P683L424aTZ5uYuSOm5hLNr1AUehWWQsR0vBfKz0Q3I6oT9iPXBgE8d3K88nTPt4V88MIw7DSknVIwaLPvSm8o303uXgtoZRfiaJ6zkdmQX7gVi5uJV0mq1Bf6H7XSQ3uuzJJ7u4YvmXGqKGfYbl0006LjWqM6Qwjhfz2i0KTinptRG3NM8Ffx3SReXasiB3oqeoOFMBReJ7iP8TneCXOei_Rbpw1IrUlmoft1L_aDkhUn2WT8T0gkDNlUuZSgXGbao8xW3wR2JJzPlMWGJBFFeEOYW-HRB7gy5LqrcICA224tHYVRhOidY0IkD9TdFMut-lgqaP8etnPIwmy7H0QAqBq-zoOwkU5qQ_m6mBJIUsHkLY_utbqgXjncmfJVolQU3b2zewuq5dHRn4m6rO9SFBmqKKNexzHqLh4nASpdqWFEKjOindMhxzfhSQoYEVVfaZ5qErM3oLn_S9WgT9Y7UEbSwr7CubWLsYWlztL5mXJWEzm433v6w6zXnCVRZmY0_pw3iEvK5VLGIOOnPN65YNnPYGBhqIJmuY9Jb4ifhPaWie3t0gC0DZj4IY-enrFzHOJkpG7w02rxFhoN0-S6rKYNyTgRArzq2FImvw91UoLKysYIazq8UHSRNKE6EsPsl7rbL6RB0bEYZCPJ6KETAm58Bvd-ND4xH221lHmSMg8iY6cgmnBZkZLkpgLxTsuzjmMOv8zVpndD6koe43ay_8dwqCzEKCn8jleXFbZYioq_j9GoQXPLfNUs5i9VF-2dPCUePrrGBkDUqVzfzqw1VH1G-BXfcvXoBzh-2cA"
 
-shopEnc = "Oi0MnD66zvhWtuJdgqGNJ4eixXNkZsbzGlKfkr4skdmEAikNEUj_JUPCk-SYJo3_r3UvMBFkZJwFKUVC5pzvIt1TC8QMzQCug0bEP6cANHPkDEsbfq7pOnEidkZUQlBeQnAI1BwhYUdI5F39cAmEuYIyV026hNlVpPaBUGXEdTwdHk3q9S4Xbkp21UHeIhXbd7oyOILWgslBt79dkUPileIJPjOFMzUnMteXGhH-CXhJs8VyitSAjQ"
+shopEnc = "rGud_2rg-1BIZj-CBU-LbPlgIL7vhIFwVXTzq7rKk5cE2cjIUoqdIHtAtxx8jwyQmmAGRvFrO0lIgLXnjL6U3f8LyIjx5sJ6EivRj0vz3YT7T_XFrT3ut4zlFRs4RUe7tp06uStcT7UH_VB2ZyMYuvhzmoeTOV1TGnbIh1V3Bk_LKsIBN0or0b-kzGno9drevJ9sODfCNWzhjeEmniwFciixwqk3I9kuOQ0GGjXGwpOMyGbFdt_HcA"
 
 licensePub = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaCrvtFqwEGP/YwNutzWtokSHe1gOSt+qZvkyDRFpUZn2e+d4BJwr5ymVMZsGliXJtyz3A6gw6fO0V8gPs39rXA=="
 
