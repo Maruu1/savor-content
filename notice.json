@@ -3,10 +3,10 @@
   "popup": "多开沙箱组件更新, 现支持一键克隆, 请尽快更新\n\n不喜欢用网盘的建议加群, app或组件有更新会同步发到群文件",
   "popupForce": false,
   "version": {
-    "latest": "1.4.33",
-    "number": 1004033,
+    "latest": "1.4.50",
+    "number": 1004050,
     "minNumber": 1004028,
-    "content": "v1.4.33 更新内容\n\n· 新增：一键克隆，未克隆的应用可直接跳转沙箱克隆页\n· 修复：从悬浮窗跳详情页后返回失灵",
-    "url": "https://1816411002.cdn.123clouddisk.com/1816411002/41129796|https://1816411002.share.123pan.cn/123pan/8XXqVv-ozZlA"
+    "content": "v1.4.50 更新内容\n\n· 新增：点标题收起侧边栏，顶栏改为毛玻璃吸顶\n· 优化：Toast 卡片统一高度，多条消息自然接续\n· 修复：脚本缓存导致功能全部不可用，并新增降级提示",
+    "url": "https://1816411002.cdn.123clouddisk.com/1816411002/41671760#|https://1816411002.share.123pan.cn/123pan/8XXqVv-wzZlA"
   }
 }
