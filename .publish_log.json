@@ -1,6 +1,25 @@
 {
   "history": [
     {
+      "time": "2026-12-23 15:55:18",
+      "ok": true,
+      "message": "发布成功",
+      "files": [
+        "components.json.sig",
+        "games.lua",
+        "games.lua.sig",
+        "notice.json.sig"
+      ],
+      "fileCount": 4,
+      "meta": {
+        "size": 17835,
+        "games": 9,
+        "expire": 1805788412,
+        "expireText": "2027-03-23 15:53",
+        "freeSlots": "2"
+      }
+    },
+    {
       "time": "2026-12-02 06:29:15",
       "ok": false,
       "message": "上传失败（看日志）",
