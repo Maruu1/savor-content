@@ -2,6 +2,15 @@
   "notice": "",
   "popup": "多开沙箱组件更新, 现支持一键克隆, 请尽快更新\n\n不喜欢用网盘的建议加群, app或组件有更新会同步发到群文件",
   "popupForce": false,
+  "inbox": [
+    {
+      "id": "sandbox-update-20261223",
+      "title": "多开沙箱组件更新提醒",
+      "content": "多开沙箱组件更新, 现支持一键克隆, 请尽快更新\n\n不喜欢用网盘的建议加群, app或组件有更新会同步发到群文件",
+      "time": "2026-12-23",
+      "pinned": true
+    }
+  ],
   "version": {
     "latest": "1.4.51",
     "number": 1004051,
