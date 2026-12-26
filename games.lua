@@ -7,7 +7,7 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/2hiyvxnx/s1.enc",
@@ -42,7 +42,7 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/gbgsxib7/s1.enc",
@@ -77,7 +77,7 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/wsf4jmfp/s1.enc",
@@ -118,12 +118,12 @@ games = {
         hasSave = false,
         supportsAdvanced = false,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/qgcfhhzq/s1.enc",
-                sha256 = "ae277145e7bf0c748f4fd9635ad9f3e9d5afdf5610e916a1f5cf11686e858e52",
-                size = 7211,
+                sha256 = "843f888a46b3ccf650d64fa654942f5fa7318fb0fd7455c96a8dd4cc05aa8b5b",
+                size = 23855,
                 name = "s1",
             },
             meta = {
@@ -135,8 +135,8 @@ games = {
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/qgcfhhzq/s1.enc",
-                sha256 = "ae277145e7bf0c748f4fd9635ad9f3e9d5afdf5610e916a1f5cf11686e858e52",
-                size = 7211,
+                sha256 = "843f888a46b3ccf650d64fa654942f5fa7318fb0fd7455c96a8dd4cc05aa8b5b",
+                size = 23855,
                 name = "s1",
             },
         },
@@ -148,61 +148,67 @@ games = {
         hasSave = true,
         supportsAdvanced = false,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/s1.enc",
-                sha256 = "d1f691ecc00370aaa8306a6c9646abe8be4485388e1a53d9b7a5336136882a43",
-                size = 53843,
+                sha256 = "eddc085657170e6a2fc7595c277c4befad4774a02f2c77b81ba19d7dc6a123bb",
+                size = 131467,
                 name = "s1",
             },
             meta = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/meta.json",
-                sha256 = "1553f0d1671797d7bd7607b80774071a790911b1668f7711a78227b437da927b",
-                size = 876,
+                sha256 = "73285f1d56ca5d88be4ebc56663559e7dbd6e0f36486259757a395951d607565",
+                size = 1458,
             },
         },
         scripts = {
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/s1.enc",
-                sha256 = "d1f691ecc00370aaa8306a6c9646abe8be4485388e1a53d9b7a5336136882a43",
-                size = 53843,
+                sha256 = "eddc085657170e6a2fc7595c277c4befad4774a02f2c77b81ba19d7dc6a123bb",
+                size = 131467,
                 name = "s1",
             },
             {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/s2.enc",
-                sha256 = "f6c4abf95259e59b0bb25628f206bdb3ceda923b1e0efe544e59faae7f1a333c",
-                size = 55615,
+                sha256 = "65f8ab04432e349a968c1d0143e9e47c6c8b103d1e381b96cf0c057a6bf516cd",
+                size = 132875,
                 name = "s2",
+            },
+            {
+                url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/cbq2bqqj/s3.enc",
+                sha256 = "f497760d93e4e9204ed1a89ae46ee5530c61855970da0deed6d3847c9995aa4b",
+                size = 158091,
+                name = "s3",
             },
         },
     },
     {
         id = "1011",
-        oid = "izsnm7p2",
+        oid = "ra2ec5ga",
         bitWidth = 64,
         hasSave = false,
         supportsAdvanced = false,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
-                url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/izsnm7p2/s1.enc",
-                sha256 = "bfd4f64abe4cf585169f896cd30ddea32d20861e1233b2d959b7b31fb4d07037",
-                size = 3103,
+                url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/ra2ec5ga/s1.enc",
+                sha256 = "3bcfa677a89c7c954d6b9f1c3a32100d6d795e3b4667735d9aee1e6b6357ef18",
+                size = 8135,
                 name = "s1",
             },
             meta = {
-                url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/izsnm7p2/meta.json",
-                sha256 = "9aeb61dcc26be27595a1e574781fb3cb3f367e2d2d75c33846a675b6215d83d6",
-                size = 470,
+                url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/ra2ec5ga/meta.json",
+                sha256 = "355268a460b5e73c63ba0624d39df9901b7fbe1e38905d5f95912c75a96644a6",
+                size = 562,
             },
         },
         scripts = {
             {
-                url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/izsnm7p2/s1.enc",
-                sha256 = "bfd4f64abe4cf585169f896cd30ddea32d20861e1233b2d959b7b31fb4d07037",
-                size = 3103,
+                url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/ra2ec5ga/s1.enc",
+                sha256 = "3bcfa677a89c7c954d6b9f1c3a32100d6d795e3b4667735d9aee1e6b6357ef18",
+                size = 8135,
                 name = "s1",
             },
         },
@@ -214,7 +220,7 @@ games = {
         hasSave = true,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/4k4irwpj/s1.enc",
@@ -255,7 +261,7 @@ games = {
         hasSave = false,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/pghcf24y/s1.enc",
@@ -290,7 +296,7 @@ games = {
         hasSave = true,
         supportsAdvanced = true,
         revoked = false,
-        expire = 1805788412,
+        expire = 1806046791,
         files = {
             script = {
                 url = "https://raw.githubusercontent.com/Maruu1/savor-content/main/ufqafgi4/s1.enc",
@@ -330,9 +336,9 @@ premium = {
     freeSlots = 2,
 }
 
-metaEnc = "WI99YNFAV_uM3thO7bZZghRmRhK5ajPm5jocUolDUaFzohvM91ZwC6ke4jJTJz0o0EMfE2WQvWpi3CDLym0gWgwt305EKVSUoIkbifaTtQlTJKCMbMTwMyjNe9QQjy2EDdD2wc_r8iBx5kYqA7BjmlwH2O0jh4BLNdmJQd6bxwMYEpkIJ3Zywwjpq-ns9yrzHX6-6ga3ou8_6mDywXLOKuAa1p8-znRbMU4EZyMY9I6ya7l7F4wsTcBTs8uXmPFEQBxQ4c8PIK7tRcwrNn-yG5T6b6K7J4Vmro09ufVCYRHqEGQezFT3PfzoWDwwie0Yy4fi5akhsa1_TS70A_dZp9p7d61UFTHL9lUGl_QAKeXtws4N8ISbY2kSYoTaOhVnXWKXb7Y384zuylST6rhmE4vHi2-yOGHVo2NrnYzqgECMgdx80Q5CQd60j-Q-NBTQWvXBzTaJYUtE6t7pJDlzmZX7nKzr9oSArtQFZUg0NB-1u6NSlphDG5crGfr5LAM6GctqG338hJwHME-nTFbKZbWYv_an3Dng8NRuBkVhMmGueo4tywfwCII81zRt5Z3Gy_JxdNARpH66vNffnhr1LLxUHXDGCbYiiM-rc0QM0uSOZzxQaRPW7R0ceHkP_EUyrrFLh1RRfX7xyN_84FfCSu-CpywhG2iY8jYBOBIqzs0gDauq5QZo9rEX_6YmxyzJUmdUaCiJgvKtDr_KqAtCUXrGbcYAzyktH2uKpgnWRBtPbiwYRpIu9eFjf_CRAi0okzm19P8DtWrg9uMAV4DRd_S84lRmy4ZaCwRAdyDQmLb9MnmCszLeNAwEjj1Y1uitjucgJqX2OgAIp8inDY-adu8JikhJ0lSwDAOjfknbqbn9pf9R-f86p7Ttwpcu8R6wVnAL981caccl0UAW0J_Avub4qIlxWGq_9RCr1aX_o5O-KHA7ULPS6tnJdTRE2e8PhfAmOvvlmaFsZ7IZIrDJre5E3sG6rhckywWfQkDxZj78VTZZ-qQpnir3kCn2XSv6eKF10qqHpDlLotLLhPpIeBzL1bpjnDQTOJe-qDrub5uHF8IK6uwt2ZOf-ZHJ-pJbvrFJBPjDltS8A20h9v3TajmEkPTG35ZaD4VJP-jyYOmx9GQ-oVBacrPzd0oGrMY2gw8qd1Jy_Cd3iRpv308BrGtIXAU3dvdRFy5rjL60Z0Dl6gSFWKfiTZRBWsGbtrrjV-QulKvlxw95E4hOT82mpjHl2z8UvA27NDwRGFC-ll7S9IkzJ5fCjw2acEc8bg9ldUfO-rcETd-Q9v4byRMp5o98_lnVknZr1cEim0HFPas7SruZhnV6lfBaK9NJoWDbnkNipxDVaqUWZi0bntdxOKGV3FrVTXkqpKRP2POtpK4zfr5Fu3kSzpVUveMU2QwqGcHxZ-l0UklHAuVtbum3-DviTjNCJm7sPx6fQE0D790uKzsV1hazjpfAE5eZC56Z2iPAgdntxw87dSm1rPAtR-8Oykkl3gOOov8OFq8VHLsckAMFSlUN50FgVcx89wLItmraMcQfT97oV-BK__8eT6jZjE9rNEyAX9XQEUi2287nh5JV4L1phJMj2ccAtzOy_8Z5f9bTXU1Ovi1YUraRBkAhrSiE92AIEIqoS6AGB0rrV4mZkOMBO_Zm4vOwDOu27y18WmBc1bU3S32xJ7A0CzrOTsqglFg_O4A-vzY2nsSp0e4G8gtS-pKP-spK-1C7Sy6mIuqmNmUkX2g5G4L_TxDo4Pc-Id0Vho9mbv2_B8Z5mCOof93ZlFSy1EGeUke1ub-oHyVXM1SSzzStvtlCuHCXD_JWrCJKuSWcREOObcuHiXikimt0TkW4SzRKG9KsYLjecGQbKmIfxSQfcwgf38-FjLhjQHnemNicIa7qGACf5dZj__XWtE_-kZNpzv40isJLcaozOc29YQsFUXwYcN0miwnOUQ3rPR-Kx2_h91qO-gBSyw6k6uCsP97zgEcHFmiZvXYEKyoVKI-jsLkqT3Emyeoed-sNIb0q1cqAvzzAcay5Ivv-MBGsAUbEMLgy-B-FNHkNX7393GjLb1yQ9G2vD4Op-xkLQl9arrZPvNIX20Jd9oPNPgFH8gcL4erEXpBsgkPaho5RtiZ8yt_-LDIpZSkNUd9ppYuiHZTKriow3h6AaqM6AQdFvtT6Fa2n_r4tk5r1Gm5qGm50rlgJTpWvQLju7RbqkBmKpe8lFAAJNscEFGcurP5DxYIPU8kf60hwZfTtPMG18WItUc_PRMRUPgu0Qnfviw8s1LJCJy75pAu2DSl1mEafE445cepBvKfsQ-lmTXYgRNIBb3T9RRY_ngOfrq3SREQJnRVPXp1E9kt5SZrb9OKs9e__C3FBMrFQyERG0rvTc8wDyRh7aavLOnd0exwnNHwArq9dLnSkIvMTXRpKFqV8l0nUkblbP-39XNBI2iASMZCDMsHqJWMZeDSGOc35msB-sLzukRYZ_PeAyCuNk_wdvvTWg2T90fuAe7TjLNQgzLYtUNwo29hqy6LydrtJ5NRCipjRHV8LrVSIRjEwwmz91uFN4-jbqrguYGrhcSXbsYXxp8Dis1ew35wF63uilwMejvYyp8aDyDeGUNXPFTkyVgbkWEgVqAOu-2yppL6jcNcXla-gZHcQ7TKxQ_ff7nfMztOgBJFckLlLQQAzbtVic7r1uvWX0Eifrn9lcPBSollC7VPoh4T03vtcSlQ_hu-UZO287yjmTU1TEjvqq-e6XZT9zrDwyRdZq7M_ODcZ7IglO4pS1IOai_B0JT_dt-F17f8dUxOC7CX4KI-4_cmDS0V5DzmZrzTemmisutetOzTkuTRoOYEPnn7FBvCzpnidrm31qTDHzLOT-xzgYwIXcUVYrMeBaagAQE1zHphw6-6V-ttvrcHYIbohW2t5V0eAOmG7UL1qbPBOD3YLcO2Ce1DOT4MWZm_OKPkTEY1X3iEkkqDuC3XmYgF6GPywcXoSSEtvCLC6w7xCuEWelTDu2pqeNdP7qh2-vApORoBKAhJZatH_4s_1Ds0sgAP0jO5mmLIJRVUK7-GDqPNJ5VR4czURk-rf_juocaCQbHf9FWCeYIe6yxLYBHu-ucRTSvr7UB5jAKAoLbOVUsLPUExdiwJgJpl-5jxe2qCTZGLHG-Gnp_8ico2aANaS8rihX6Fd5rbZGdPZ_qusWOECfqnDgOE-rwQn7RJjHZzAHGMaCiWSwvGiu7h1UoIV4Nh3D6w9SVIOw7Vl901pIouMhjitVlEO2BS2ucSzA5Y-l4JEkLKJgH9roV9-N1_h8hOy9TZJCo7hKUVnBdoo4HHJFMnpLwhKRKrut6H31rGz_mH5WRDg2f2_2LmWLrr87B5rNS-w6S0t-kxsiZULbWQiM5CvMh9skCvQJKBwInOw3PEFEXXdq3ZDMUnNfew4DzvNPc_oT5QegvTbQNidON9Wthj6-2N9wnL6VDIV2uousVd4NzuWqjcst-fk1n5Udcnrknuqf-KiOUIh_RTPDmDdZ6TvbhGWZ7PIVWGz1vhDw0s1-iTZhbb7BliphH0rUEnLF4I1FcztdF1sT_VQyET6W8ixr2qUtWm6cUsnOK2AOgXDyUA_4PRhje09xtT7KZ2Og6IBXAXATBsYagsufiSx9STfYeRI1VutpOAi6-tpS0qCcUsrbEJaSot-yrxHazMPNRk3oQ4OujC6aq2LbHNX3aEyZDss9Jye3_P2pNhplLc9E5QC7rZ8xinzzM9WobGn6LsctfkfMMBeNuTFJ_y9O45JtWmuIpcb4P5XhIKOU_-R6W3jhAu0v_Ukwu7pg6EtwvHipvSzQH9m223_U_pgkDBHJQm7pAKWGkZDz3_ZxuwWoCBOJrS9KM_2U1DhboWE-n5NY4kChey5uJchoj_JDyn7nbTOrNir-ypMySY_OTtK621jTUqu5ObfTXpqNMYxWG70ZkfXbEufxBwGZSZlwFfzmbhcanZObxTbx0HlSR6hkS-Rls6DVk0FB3f9e6pGLeZB3fG7RkT_jDMlB0zdFoiSVnQiiZWgYaDbFmnMZH7XrHpIknulfIbLGiCaXXT2vVyHa3HW-jKddR76d8wpeg5cp3O4GjsjqDkXoCnOZ4Y-f25e54vS5sCHaRyoqS9rN3tXUhFlv4iesacrWpRhlc7Wy_x9jBJy7GI94vTG5GCp5B7JZ-qX10pQ5VrmuEevR0EMIHdTjJZLCNyUMQ"
+metaEnc = "pruFo7wMDJDVJvzqIQQkjpVa6Wvth_8lxchA_fJWrqs7gWbmQdGB58Kt6Qsvp5KblFFIzMFyuTKEuHTs1jKjjFhcVU8sFZfIjiZx0_CnqQrgXn3gawa201w2IGLZxAwoRPGnVLeefl_rbhI1PymyRKJmtge_Qbm_12Rb22HTXIprWs_UJz67zsby6LyJi2AfiMOTNMHtFOons63Bml4P22pB-eM1qfnMIxiJdwagpzbPfVdsg8CuJjGUlk9WKPlvWGjM_uNq6CVW4i5YtUrjks_O59UC9OMnw85YSFcGFzOU5h80kwydQNmu4vF-Xs9Op7be47RfaGJ0c-_qFTSgC_FremRNi9BPFf2VdGpAHwTUPSvmvn3XnIpk5G5j2PX7Sh-gm7oQ0ejOaogRA3oL7mwXw47wXBMtK6lazJGt1sWGVpEgXV4l38mdQy-2deD1zwVpo8FOYtqYzLwqs2jU2Jm32o1jm46dYzPNIT8pOqwTn5OWP0eSdEEt76_7ePpZ-r3o3tKtRw5IoT-EwS5LcSsjkb3dxKRH2CD-VaMOo0eVaQbXsWyI1mzs2b1BcYcdppJrkz680gBJKTbp_mB8xLe-QMz7LfmUE41MEUyAYIuhbaWZoAEPzQtKHa2YIZsZ8h8vEc6gH4XU0v_RohKNA1-VlZcPFfC7VM0NNdjzgklHYd0qWb5N1MQ2POAGXrEuiuDgpqgF9tWh4A1_yp76lrywvqYGvmMMaE4H_f46uVRAtsddKtctxE-SKs-61pp8E98o3HpyUm_jHXfZt4EASFgthvT-ucs6xfR_wnPhWR4ugg9iOg7P0dfkvHHu42hVp9OOriATfP9Lx_1E8cQycY6jF40IbQyldg3RkbcAbz8OH0Rp74eyk-_dsC4qWRBeEFaZorXg1dScrrjJKSfkszVmBK17j3jYMb1oFlsaxIirFoBpwW8o3iHzMYu1WwHrfKA3iQbHeLhf9SeBCy5HqocqLQ8RAI_nnWWzizkuMAg7cZ7eYeZ2hbsI8Qjy-4xQsBshgF267j4NgcczSgXOriJA9bUOPw4ZrvdRZT700jsVSrUNbiuxG76lNab6s70nOzoR8WjRi25qcGyYUxS8k_g6OWVoM7SMF9VCPljIXjzIqGf4DkqssjNlihjAIu5UiDmf5Ld46HH5uIZZl2iM_lynt-Q-4-kX-pPiypDZBiO01uyX4yxrHCVIC0Qxwwkt1WuzNP3U3rw9qB0Bt_vKx15JEcZHInkVa8gluKTXh3DctktkKIomoWcBPJtJ_DflKAMuKvUuQWgETrq-3xabSNP-SiiH8_hphlvhSAAAo7IPUqCM2KNbqpEDsqn5_LEaci5jQ0X52oIbYtLsacH36qsJchIx6fa8o0cs0evNii_eurJFOQ7uS-w-8xXTMunIusQ6P-qkAESYMjIy4mS6Brxp4UCkfeAbIfYdqkQ6RJ7egxo6_S5UkgHjlu4AdFn7kV7D2RkxbAVlwJCKqDDR3-wxr2217CE4dm5uwzlUYmN_RlaSEdsv5OCVezc4iRn_sLFsQl3YS9Z3xaW1jLfDPRtkh1cZrZ_qyJuDmGaL3gzTACKW2Ie6nlDRkmuqZTRmOGbKiql4Ugj7dNSArKY8bMtcKMHlzR_b0p8A2W1BzI_0lOLn6NBw6BsRsh67CsBTVALJN4oG5bJ4bNZyScVT-1TTgPwbzLS9dwJwwjYGz8I9QvAd0pxjOupFDCwmsig7siAQcigMbCiUqfYcMIZyAK2bpfmANhKGPgekGT3LF_4TrpPQy0wtPwUgZ9rWvFaJLqVe2asGDkTD-12CMf6P8dDa9DexwHNl7NIdszLqQfITdzcOU--mZm_CkYuHk085_fZqA2zvJqQr9pg5bt9RfpaGDOU9Q3-BZDEbsHflPBDrh9Z7BoKdfoLJo7osdMEpyhTsTQd0QQ6uaVEF3iA0wnGIpeu8ie4aupINGjXhmNBw9lRBvMmmT7nUaPZSGFfJZRQ_Vuj0xBlCEz4Jp1iY8c3JsOIt1oqPUmk79hrPMGKBigUGTOWOj27GBb_wYN-xA6EY-TDom_h6eft_Rvn-_XgEXNHyG6HdSheoLL3niTSVgryiIMP0_-H_gmjS3hAAkRts6ppHcR2F7DOnnf9ZQPrGbR8GMRjzHq0QwjQUG38fSvgoH9dF5h-0Yz3K6Wlo-Kr6oA2cTJM6AwD_-ZArjGKkdOgptnLrGBxXGOc43Ju8LlLiaa3tNA7ilhtFS5JQNArWrBbJ99oztABGnJ4pnp4_Ixv2QGZ8NCpV9EvEtgdmxbeixMRikvDjalPyMcHYkmIIOserZ6CG77zNIbzyFved5bVNsrv5gt9z1se-zJ7C54MBe6HKWjQBwfLPpgnYp48p4RHbfwTLh2jgarZz3TXPdFZHuIis0fWuvuMmzWfSC0ZZF1OIVhUvWZLhYGPS7DtYUPEkEpP6MYnrx_9wuN01is-ANAEbIwAfb3koh2a9khSkbXKpGeBXw3Gv10p9ieHgdnWIu-Ws8pMvNz6ULB-QMZ5jJk8zUx4uLnQvMcLshTCnHK6cgSCMgMmN2bRondnGL8UjgpDPaOX_yh-g9X2Xvn3ZBRSgZCTMAqFRvYPMVeYXgX7jyh9tZFhH-wRCIaljGL-EHpdIEeALBkmzPvugaVnPWsF1R2Xy2jtYqdq_ZMUjqymTwmKB2oFAm-3ELdPiDsC_RUpSTIoxucEZ6MXnjjVJHO-pNCVdNnbnR_4K5_rMa3ifEvbh7UDn13F55a87GjD17LVnPAx-SkayM6qCBs5vvRomJQdK8ehuZ2p1p31d68SxpoWsUafzRGuVTwE-9rKJwAPZiEfy63QvL-zNf1etyDdjIn20TFhthYQbnyjMEp0L8a75kLB4hjyHmNavxRPZjnUGENhoCwYu1i9hzmZiqlzUWs7oENhO9lQpvAuzunyb2GyCzqEXvCGAyGpMgZzwoiZ06C5lNJBu99sa_KbmfCAY-vW-fdnS00jZEjYH5RqQ8uXw262Dh4uBSMDQf-tRkK7DDxKd0gyIUFo4IvBszlR7cL9f8qvStdDV7x0_TkSOjkT3_Hp0356jHOTg12ceZlSt2CQ4FzHKBQVSHW-OMtk7Q96082E-_HglTbpH3TMP5M8Y4rlhLZIPIzeHcAmxVjfyQ-i4D7hZGu5x5A_vt5ToKQjqNfifPey4dbCW2VAPuIBsJTQAAdbCy4-iMNWL8UIJx5vGaeWjuKd6dZ816QjXJlnY_bAXFvCwsOtIshzE3AWfSVRz-gX5rNib_60LpjyKgifvkZQLWZQEY2TC1Ctse20-mYWnyne5CcWPGgpk5ufwQqahI_OeBbZH-WkxvlIS6bSMBCVdhXZnZ77qekMBhv-dGpn3eRAHi8BLP3aQTzlQjQUPQ47CLRBzjTDx1x3hJ2BzZnGBQ_KRDrZB1PlBMAT0sR15pX4fNIWDXSf95SkcXNikxnwRIAhfoyfxpamirGvNsp4GtDG4rYL2H242SWxwLOWLtv20i6YRFXh7YKyYvuEZQM7jMoJF8vw8hDBfWI1AUXvgXhcjFSbzNeiPDzSCPJEuYD1pE7BrRojwQ8659CmxSKwFBTy3Qql0f-9fM4DwUhv2R_hrwV_d13Sb4Qw6HfoPS8TLm_m-eEckPi050R2fZFLdCO0K3hGC3qpAPpcrbJnpamMxNo1mwIxLqb4qsTVzmQXiaLoiPaiKhZIztHKHnJABMtFZ3oTGiT68S26op5kiQNuMjpvy3CTSo1k8p0_T0AKQn7pa8KvW3PscYmCO7Mvyk9vQ44YwqZIibKNruuCFhLvB9Z8_GGjX0Pm_yltGl7RCORmRnpEN8ffiD06iO22e4p0rmTqbrACgvZP9Yp_kBxmHWmw4-P4v0oAI07DEAXPr2qr6C6LLjGVbSr000rfUkwlspiFWMrGGlwAJwUCOFTzFviyXYs_BudDpwJn6FBM1lrAo5cHmKZ4fL5M1sgUo1gL7yLTzGVFSmrGfEx2ghcIlAKOHKxoZiAAnmDVhsug0D7-ycO9W5am6ZJ2whC-0BIjuo1FwmJ-iRTHQQGIPWUFinV1DZKG5UrYt-nBrojaEOaAu-_pEDSW8qFhqMXy74_zNqJMlIu4dhSiaXmc4r8qxd1YTMPEyX7jS_uc9DhK3oO7p01E3cD_B_ZyGnrRUllVUlgnhGfSmZve57ZEHpLgAmXbwYPGZ8dCoomfO_0zNwPQ"
 
-shopEnc = "5nPCFtC-B3M-LPuqHxbxAWNEfcBUdBLxeMR1keqd9RwLGmdMVLMwPxtKIs6DuDNASAM_a3RWsWLkYl9yhTu2UCwgHU0oLozISkIRZJ12kah4-radKdI7qohD8LzyCe5kiUfNKUauvnZm1nucRNVfOLtfFjreeKNQXbQPcQv2xfLxrdbmqpPM3RVt1vS_tN2tFlTeP6T2VBDmtkyHdjmZNnmJOjIj7JRUaF7qeJZLfd8dYyR-sinOIA"
+shopEnc = "Yj17HyNylcWjaIlokCJdksN8c8LgPcsMDtfR0HcD4G1-Gxs8kTI-C1yz_yB0XV_NWs6SeGvpJhqqgj5i3H18FBAtSnuNOqYoLOfyApKF4OdaUfA5HNSgqtQ69C0z_Wg2ufKlnevIr8_1R9QIMwvLbbb53qNL1-Hy6UALJcP1OI65mQ0TIKlv9n3-ci3db4GAYWw_AlrHsvgInUiD4Yd4jRvEkhM8YxD4IrtfmaTKHzw0DbR4IaeIQA"
 
 licensePub = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaCrvtFqwEGP/YwNutzWtokSHe1gOSt+qZvkyDRFpUZn2e+d4BJwr5ymVMZsGliXJtyz3A6gw6fO0V8gPs39rXA=="
 
