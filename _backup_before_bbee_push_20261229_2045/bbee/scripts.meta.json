@@ -1,0 +1,14 @@
+{
+  "game": "bbee",
+  "scripts": [
+    {
+      "id": "bbee",
+      "name": "默认版",
+      "desc": "一个神奇的菜单",
+      "notice": "部分功能可能会随着版本更迭失效，如遇到开启无效请反馈给管理员",
+      "file": "bbee.lua.enc",
+      "needJs": true,
+      "order": 1
+    }
+  ]
+}
